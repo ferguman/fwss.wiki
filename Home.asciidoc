@@ -1,6 +1,6 @@
 
-[[Use]]
+[[Use|Use]]
 
-[[Code]]
+[[Code|Code]]
 
-[[Architecture]]
+[[Architecture|Architecture]]
