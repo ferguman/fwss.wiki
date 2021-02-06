@@ -1,4 +1,4 @@
-# Home -> Code
+# [[Home|Home]] -> Code
 
 ## Create a Distribution
 
